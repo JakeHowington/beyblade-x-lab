@@ -1,9 +1,7 @@
-
 ---
 name: Bug Report
 about: Report incorrect application behavior
 title: ""
-labels: "type:bug"
 assignees: ""
 ---
 
