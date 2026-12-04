@@ -1,6 +1,7 @@
 -- Created the enums for catalog tables
 CREATE TYPE catalog.colors AS ENUM (
-    'blue', 'red', 'green');
+    'blue', 'red', 'green', 'yellow', 'orange', 'purple', 'pink', 'brown', 'black', 
+    'white', 'gray', 'silver', 'gold', 'bronze', 'clear');
 
 CREATE TYPE catalog.bey_type AS ENUM (
     'attack', 'defense', 'stamina', 'balance');
@@ -24,6 +25,7 @@ CREATE TABLE catalog.blades(
     name TEXT NOT NULL UNIQUE,
     bey_type catalog.bey_type NOT NULL,
     ratchet_integration BOOLEAN NOT NULL,
+    only_simple_ratchets BOOLEAN NOT NULL,
     line catalog.line NOT NULL,
     retool_of BIGINT REFERENCES catalog.blades(id)
         ON DELETE SET NULL
