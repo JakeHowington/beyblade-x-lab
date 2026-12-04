@@ -1,9 +1,7 @@
-
 ---
 name: Feature Request
 about: Propose new application functionality
 title: ""
-labels: "type:feature"
 assignees: ""
 ---
 

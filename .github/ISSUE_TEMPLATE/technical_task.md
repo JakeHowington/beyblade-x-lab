@@ -1,9 +1,7 @@
-
 ---
 name: Technical Task
 about: Implement internal development work
 title: ""
-labels: "type:task"
 assignees: ""
 ---
 
